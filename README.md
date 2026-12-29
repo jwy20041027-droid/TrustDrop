@@ -160,8 +160,8 @@ TrustDrop/
 
 `scripts/build.sh` 默认把 `安心打开.app` 生成在仓库目录的上一级；`scripts/package.sh` 从那里读取成品并在 `dist/` 中生成发布包。GitHub Releases 中的 DMG 与 ZIP 即由该脚本生成并校验。
 
-## 开发说明
+## 署名
 
-本项目使用 DeepSeek Harness 辅助开发。
+本项目由 **DeepSeekV4.1** 与 **Roxyiiii** 共同协作完成。
 
 [![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
